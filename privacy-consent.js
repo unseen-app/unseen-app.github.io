@@ -27,15 +27,20 @@ function loadAnalytics() {
   document.head.append(script);
 }
 
-function showBanner() {
+function showBanner(moveFocus = false) {
   banner.hidden = false;
-  accept.focus();
+  settings.setAttribute("aria-expanded", "true");
+  if (moveFocus) decline.focus();
 }
 
 function choose(value) {
-  const previous = readChoice();
+  const previous = choice;
+  choice = value;
   saveChoice(value);
+  const restoreFocus = banner.contains(document.activeElement);
   banner.hidden = true;
+  settings.setAttribute("aria-expanded", "false");
+  if (restoreFocus) settings.focus({ preventScroll: true });
   if (previous === "yes" && value === "no") {
     location.reload();
     return;
@@ -43,9 +48,11 @@ function choose(value) {
   if (value === "yes") loadAnalytics();
 }
 
-if (readChoice() === "yes") loadAnalytics();
-else if (readChoice() !== "no") showBanner();
+// Keep the active choice even when localStorage is blocked by the browser.
+let choice = readChoice();
+if (choice === "yes") loadAnalytics();
+else if (choice !== "no") showBanner();
 
 accept.addEventListener("click", () => choose("yes"));
 decline.addEventListener("click", () => choose("no"));
-settings.addEventListener("click", showBanner);
+settings.addEventListener("click", () => showBanner(true));
