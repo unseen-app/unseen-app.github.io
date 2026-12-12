@@ -182,7 +182,7 @@ import { prepareFile, rasterPdf, ACCEPT } from './imports.mjs';
     $('page-prev').disabled = state.busy || pageIndex <= 0;
     $('page-next').disabled = state.busy || !documentFile || pageIndex >= documentFile.count-1;
     $('page-select').disabled = state.busy;
-    $('save').firstChild.textContent = state.cropping && validCrop() ? 'Обрезать и сохранить ' : 'Сохранить картинку ';
+    $('save').firstChild.textContent = state.cropping && validCrop() ? 'Обрезать и сохранить ' : 'Сохранить ';
     $('crop-toolbar').hidden = !state.cropping;
     $('crop-apply').disabled = !validCrop();
     $('crop-edit').textContent = state.cropping ? '✓ Обрезать' : '✂ Выбрать кадр';
@@ -244,10 +244,7 @@ import { prepareFile, rasterPdf, ACCEPT } from './imports.mjs';
     state.ready = true;
     state.name = name;
     $('crop').value = 'full';
-    if (demo) state.regions = [
-      { ...newRegion(120, 245, 220, 220), type: 'pixel', size: 34 },
-      { ...newRegion(392, 455, 382, 56), type: 'solid' },
-    ];
+    if (demo) state.regions = [{ ...newRegion(68, 501, 610, 193), type: "solid" }];
     syncTools();
     render();
     status(demo ? 'Открыт пример с вымышленными данными. Попробуй двигать маски или загрузи своё фото.' : scale < 1 ? `Фото уменьшено с ${originalWidth} × ${originalHeight} до ${source.width} × ${source.height} для обработки на устройстве.` : 'Изображение открыто на устройстве. Выдели то, что хочешь прикрыть.');
@@ -333,33 +330,22 @@ import { prepareFile, rasterPdf, ACCEPT } from './imports.mjs';
     const c = demo.getContext('2d');
     const box = (x, y, w, h, color, radius = 20) => { c.fillStyle = color; c.beginPath(); c.roundRect(x, y, w, h, radius); c.fill(); };
     const text = (value, x, y, size = 30, color = '#252525', weight = 400) => { c.font = `${weight} ${size}px Golos, Arial, sans-serif`; c.fillStyle = color; c.fillText(value, x, y); };
-    box(0, 0, 1440, 1000, '#f4f4f4', 0);
-    box(60, 55, 1320, 100, '#ffffff');
-    text('UNSEEN / ЛИЧНОЕ', 105, 117, 30, '#252525', 650);
-    box(920, 83, 410, 44, '#fff0e3', 9);
-    text('ДЕМО · ВЫМЫШЛЕННЫЕ ДАННЫЕ', 943, 111, 17, '#a94e05', 550);
-    box(60, 185, 1320, 750, '#ffffff');
-    box(120, 245, 220, 220, '#fff0e3', 35);
-    // A fictional face drawn locally, with no remote or personal image involved.
-    c.fillStyle = '#252525'; c.beginPath(); c.arc(230, 325, 63, 0, Math.PI * 2); c.fill();
-    c.fillStyle = '#f1b78d'; c.beginPath(); c.ellipse(230, 330, 48, 61, 0, 0, Math.PI * 2); c.fill();
-    c.fillStyle = '#252525'; c.beginPath(); c.ellipse(227, 291, 53, 28, -.15, 0, Math.PI * 2); c.fill();
-    box(147, 389, 166, 76, '#f6821f', 40);
-    text('Алексей · пример', 390, 303, 54, '#252525', 600);
-    text('Скриншот профиля', 393, 353, 27, '#777777');
-    text('Телефон', 393, 432, 21, '#777777');
-    text('+7 000 123-45-67', 393, 499, 39, '#252525', 520);
-    text('Имя пользователя', 393, 577, 21, '#777777');
-    text('@example_user', 393, 634, 35, '#252525', 500);
-    box(889, 401, 420, 368, '#fff0e3');
-    text('Можно делиться.', 927, 466, 32, '#252525', 600);
-    text('Личное прикрыто.', 927, 509, 32, '#252525', 600);
-    text('Выдели любую область', 927, 588, 23, '#9c5b26');
-    text('и попробуй инструменты.', 927, 624, 23, '#9c5b26');
-    for (let i = 0; i < 9; i++) box(929 + (i % 5) * 39, 676 + Math.floor(i / 5) * 30, 20, 20, i % 3 === 0 ? '#252525' : '#f6821f', 0);
-    c.strokeStyle = '#ebebeb'; c.lineWidth = 2; c.beginPath(); c.moveTo(120, 814); c.lineTo(1310, 814); c.stroke();
-    text('Сначала проверь результат, затем отправляй.', 120, 875, 25, '#777777');
-    acceptImage(demo, 'Пример · вымышленные данные', 1440, 1000, true);
+box(0,0,1440,1000,'#fffdf7',0);
+    box(80,64,126,126,'#ffaf76',63);
+    text('М',115,149,62,'#172032',600);
+    text('Маша',250,122,54,'#172032',610);
+    text('в сети',252,176,35,'#535867');
+    text('18:42',1225,137,37,'#535867');
+    box(80,246,1280,2,'#ddd8d0',0);
+    text('Вот контакт фотографа. Скинешь в общий',86,364,54,'#172032');
+    text('чат время встречи?',86,433,54,'#172032');
+    text('Алексей Иванов',86,579,56,'#172032',600);
+    text('+7 (000) 123-45-67',86,656,54,'#172032');
+    box(410,760,944,144,'#ffe0bd',40);
+    text('Да! Завтра в 19:00 у метро.',469,850,53,'#172032');
+    text('✓✓',1212,851,44,'#86482b');
+
+    acceptImage(demo, 'Пример чата', 1440, 1000, true);
   }
 
   function point(event) {
