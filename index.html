@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://unseen-app.github.io/og-image.jpg">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="preload" href="golos-text.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="unseen-home.css?v=5">
+  <link rel="stylesheet" href="unseen-home.css?v=6">
   <script defer src="unseen-home.js?v=5"></script>
   <link rel="stylesheet" href="demo.css?v=2">
   <link rel="stylesheet" href="privacy.css?v=2">
@@ -42,14 +42,11 @@
     <img class="night" src="hero-night-v5.jpg" alt="" width="1774" height="887" decoding="async">
     <svg class="cables" viewBox="0 0 1774 887" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <defs>
-        <path id="signal-wire" pathLength="1000" d="M-5 841 C132 828 295 814 420 792 C569 766 707 711 844 591 L881 586 L916 590 C1003 597 1110 563 1200 521 C1347 452 1462 333 1544 213 L1565 197 Q1666 201 1780 144"/>
         <radialGradient id="wire-halo"><stop stop-color="#fff5c3"/><stop offset=".25" stop-color="#ffac46" stop-opacity=".85"/><stop offset="1" stop-color="#ff7427" stop-opacity="0"/></radialGradient>
       </defs>
-      <use href="#signal-wire" stroke="#ff7426" stroke-width="3.1" opacity=".92"/>
-      <use href="#signal-wire" class="hd-pulse aura" stroke="#ff832e" stroke-width="10"/>
-      <use href="#signal-wire" class="hd-pulse" stroke="#fff9cd" stroke-width="3.4"/>
-      <g class="beacon near"><circle cx="844" cy="591" r="20" fill="url(#wire-halo)"/><circle cx="844" cy="591" r="3" fill="#ffffdd"/></g>
-      <g class="beacon far"><circle cx="1544" cy="213" r="23" fill="url(#wire-halo)"/><circle cx="1544" cy="213" r="3.5" fill="#ffffdd"/></g>
+      <path d="M-5 841 C132 828 295 814 420 792 C569 766 707 711 844 591 L881 586 L916 590 C1003 597 1110 563 1200 521 C1347 452 1462 333 1544 213 L1565 197 Q1666 201 1780 144" stroke="#ff7426" stroke-width="3.1" opacity=".92"/>
+      <g opacity=".45"><circle cx="844" cy="591" r="20" fill="url(#wire-halo)"/><circle cx="844" cy="591" r="3" fill="#ffffdd"/></g>
+      <g opacity=".45"><circle cx="1544" cy="213" r="23" fill="url(#wire-halo)"/><circle cx="1544" cy="213" r="3.5" fill="#ffffdd"/></g>
     </svg>
   </div>
   <header class="mast wrap">

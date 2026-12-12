@@ -35,13 +35,6 @@ body {
 #unseen[data-dark=true] .sky:after{background:linear-gradient(transparent,#101628)}
 #home-page .night{opacity:0;transition:opacity .55s}
 #unseen[data-dark=true] .night{opacity:1}
-#home-page .hd-pulse{stroke-dasharray:29 971;animation:travel5 5.2s linear infinite}
-#home-page .hd-pulse.aura{filter:blur(4px)}
-#home-page .beacon{opacity:.45;animation:beacon5 5.2s ease-out infinite}
-#home-page .near{animation-delay:2.33s}
-#home-page .far{animation-delay:4.47s}
-@keyframes travel5{from{stroke-dashoffset:30}to{stroke-dashoffset:-970}}
-@keyframes beacon5{0%,12%,100%{opacity:.4}3%{opacity:1}}
 @media(max-width:740px){#home-page .sky:after{height:6vw}}
 #home-page .mast{height:clamp(84px,7vw,118px);display:flex;align-items:center;gap:clamp(15px,2.4vw,36px);border-bottom:1px solid var(--u-rule)}
 #home-page .word img{display:block;width:clamp(142px,13vw,211px);height:auto}
