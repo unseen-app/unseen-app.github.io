@@ -1,0 +1,74 @@
+<div class="sky" id="start">
+  <div class="city" aria-hidden="true">
+    <img class="sunset" src="@sunset" alt="" width="720" height="360">
+    <img class="night" src="@night" alt="" width="720" height="360">
+    <svg class="cables" viewBox="0 0 720 360" fill="none">
+      <path d="M-15 357 Q45 351 98 331 Q224 341 350 239 Q486 244.5 622 82 Q670 84 728 52" stroke="#ff6825" stroke-width="2.2"/>
+      <path class="packet" d="M-15 357 Q45 351 98 331 Q224 341 350 239 Q486 244.5 622 82 Q670 84 728 52" stroke="#fff9ce" stroke-width="1.7" pathLength="1000"/>
+      <g fill="#ff6825"><circle cx="350" cy="239" r="3.1"/><circle cx="622" cy="82" r="3.1"/></g>
+      <g fill="#fff3ac"><circle cx="350" cy="239" r="1.5"/><circle cx="622" cy="82" r="1.5"/></g>
+      <g class="antenna" fill="#ff6825"><path d="M615 75a10 10 0 0 1 14 0m-18-4a16 16 0 0 1 22 0m-26-4a21 21 0 0 1 30 0" fill="none" stroke="#ff6825" stroke-width="1.6"/></g>
+      <g fill="#ff733a" class="bars"><path d="M639 309h6v6h-6zM649 303h6v12h-6zM659 297h6v18h-6zM669 291h6v24h-6z"/></g>
+    </svg>
+    <img class="friend" src="@mascot" alt="" width="280" height="420">
+  </div>
+  <header class="mast wrap">
+    <a class="word" href="#start" aria-label="Unseen, в начало"><img src="@logo" alt="Unseen" width="172" height="38"></a>
+    <nav><a href="#install">Установка</a><a href="#workshop" data-workshop>Мастерская</a><a href="#faq">Вопросы</a></nav>
+    <div class="settings">
+      <button class="light" type="button" aria-label="Ночной режим" aria-pressed="false" title="Ночной режим">@moon@sun</button>
+      <button class="motion" type="button" aria-label="Приостановить анимацию" aria-pressed="false" title="Приостановить анимацию">@pause@play</button>
+    </div>
+    <a class="mini" href="#downloads">Скачать</a>
+  </header>
+  <div class="intro-copy wrap">
+    <h1>Связь,<br>как раньше<span>.</span></h1>
+    <p>Unseen помогает обходить блокировки,<br class="wide-break"> чтобы смотреть видео и быть на связи<br class="wide-break"> с близкими.</p>
+    <div class="calls"><a class="action" href="#downloads">@download Скачать Unseen</a><a href="#install" class="how">Как установить</a></div>
+    <div class="price">Бесплатно, без регистрации и подписки</div>
+  </div>
+</div>
+<main>
+  <section class="files" id="downloads" aria-label="Скачать Unseen">
+    <div class="wrap file-list">@downloads</div>
+  </section>
+  <section class="guide" id="install">
+    <div class="wrap guide-in">
+      <div>
+        <h2>Как установить<span>.</span></h2>
+        <div class="systems" role="group" aria-label="Выбери устройство">
+          <button data-os="windows" aria-pressed="true">Windows</button>
+          <button data-os="android" aria-pressed="false">Android</button>
+          <button data-os="tv" aria-pressed="false">Android TV</button>
+        </div>
+      </div>
+      <div class="instructions" aria-live="polite">@steps</div>
+    </div>
+  </section>
+  <section class="privacy" id="privacy">
+    <div class="wrap split">
+      <div class="pitch">
+        <p class="tag">Мастерская Unseen</p>
+        <h2>Личное<br>прикрой<span>.</span></h2>
+        <p>Спрячь имя и телефон на скриншоте, закрой лицо пикселями или добавь водяной знак. Файл остаётся на твоём устройстве.</p>
+        <a class="action" href="#workshop" data-workshop>Открыть мастерскую</a>
+      </div>
+      <div class="example-chat" data-phase="idle">
+        <div class="paper">
+          <div class="chat-head"><b>М</b><div>Маша<small>в сети</small></div><time>18:42</time></div>
+          <p>Вот контакт фотографа. Скинешь в общий чат время встречи?</p>
+          <div class="contact"><span><strong>Алексей Иванов</strong><br>+7 (000) 123-45-67<i></i>@pointer</span></div>
+          <div class="reply">Да! Завтра в 19:00 у метро. @check</div>
+        </div>
+        <div class="try"><button type="button" class="hide-data">Скрыть контакты</button><small role="status">Пример переписки</small></div>
+      </div>
+    </div>
+  </section>
+  <section class="answers" id="faq">
+    <div class="wrap split">
+      <div class="pitch"><h2>Есть вопросы<span>?</span></h2><p>Если что-то не работает, напиши, какое у тебя устройство, версия Unseen и сеть.</p><a class="how" href="https://www.instagram.com/unseen.connect/" target="_blank" rel="noopener noreferrer">Написать разработчику</a></div>
+      @faq
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a class="word" href="#start"><img src="@logo" width="145" height="32" alt="Unseen"></a><a href="https://unseen-app.github.io/privacy.html">Конфиденциальность</a><a href="https://yoomoney.ru/to/410015465003404" target="_blank" rel="noopener noreferrer">Поддержать проект</a></div></footer>

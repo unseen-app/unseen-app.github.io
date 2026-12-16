@@ -1,0 +1,91 @@
+@media(min-width:1900px){
+ #home-page .wrap{width:85%;max-width:1800px}
+ #home-page .intro-copy{padding:6vw 0 15vw}
+ #home-page .sky{min-height:51vw}
+}
+@media(max-width:1100px){
+ #home-page .wrap{width:89%}
+ #home-page nav{gap:20px;font-size:15px}
+ #home-page .mast{gap:14px}
+ #home-page .file-list{gap:2%;padding:28px 0}
+ #home-page .file-list a{gap:12px}
+ #home-page .file-list a+a{padding-left:7%}
+ #home-page .file-list small{font-size:13px}
+ #home-page .file-list .ico:first-child{width:27px}
+ #home-page .calls{gap:20px}
+ #home-page .action{padding:0 20px;min-height:54px;font-size:17px}
+ #home-page .guide-in,#home-page .split{grid-template-columns:45% 50%}
+ #home-page .systems{gap:16px}
+ #home-page .paper{padding:24px}
+}
+@media(max-width:880px){
+ #home-page nav a:not([data-workshop]){display:none}
+ #home-page nav{margin-right:0}
+ #home-page .intro-copy{padding:50px 0 144px}
+ #home-page h1{font-size:7.8vw}
+ #home-page .intro-copy p{font-size:17px}
+ #home-page .how,#home-page .systems{font-size:15px}
+ #home-page .file-list .ico:first-child{width:24px}
+ #home-page .file-list .ico:last-child{width:18px}
+ #home-page .file-list a{gap:9px}
+ #home-page .file-list small{font-size:12px}
+ #home-page .file-list strong{font-size:18px}
+ #home-page .try{gap:10px}
+ #home-page .try button{font-size:15px}
+ #home-page .try small{font-size:13px}
+ #home-page .systems{gap:14px}
+ #home-page .pitch p:not(.tag){font-size:17px;max-width:285px}
+}
+@media(max-width:740px){
+ #home-page .wrap{width:88%}
+ #home-page .mast{height:74px;gap:7px}
+ #home-page .mast .word img{width:clamp(103px,25vw,138px)}
+ #home-page .mini{display:none}
+ #home-page .settings button{width:38px}
+ #home-page .mast nav{font-size:14px}
+ #home-page .city{width:181%;left:auto;right:0;mask-image:linear-gradient(transparent 0%,black 17%)}
+ #home-page .intro-copy{padding:clamp(30px,7vw,46px) 0 76vw}
+ #home-page h1{font-size:clamp(46px,14.4vw,86px)}
+ #home-page .intro-copy p{font-size:clamp(16px,4.35vw,19px);margin:18px 0 22px;max-width:410px}
+ #home-page .wide-break{display:none}
+ #home-page .calls{gap:18px}
+ #home-page .action{font-size:16px;min-height:52px;padding-inline:18px;gap:8px}
+ #home-page .how{font-size:14px}
+ #home-page .price{margin-top:11px;font-size:13px}
+ #home-page .file-list{display:block;padding:10px 0 16px}
+ #home-page .file-list a,#home-page .file-list a+a{padding:16px 0;border-left:none;gap:16px}
+ #home-page .file-list a+a{border-top:1px solid #ffffff30}
+ #home-page .file-list .ico:first-child{width:28px;height:28px}
+ #home-page .file-list .ico:last-child{width:21px}
+ #home-page .file-list strong{font-size:19px}
+ #home-page .file-list small{font-size:13px;margin:0}
+ #home-page .guide-in,#home-page .split{display:block;padding:55px 0}
+ #home-page h2{font-size:clamp(37px,10.6vw,57px)}
+ #home-page .systems{gap:22px;margin:16px 0 28px}
+ #home-page .steps li{padding-left:44px}
+ #home-page .steps li:not(:last-child){padding-bottom:20px}
+ #home-page h3,#home-page .faq summary{font-size:18px}
+ #home-page .faq p,#home-page .steps p{font-size:16px}
+ #home-page .pitch p:not(.tag){max-width:440px;margin:17px 0 22px;font-size:16px}
+ #home-page .privacy:before{left:10%;top:53%;width:180%;height:100%}
+ #home-page .example-chat{margin-top:44px}
+ #home-page .paper{padding:20px;font-size:15px;transform:rotate(1deg)}
+ #home-page .tag{margin-bottom:18px}
+ #home-page .try{margin-top:26px;gap:12px}
+ #home-page .faq{margin-top:22px}
+ #home-page footer .wrap{display:grid;gap:20px;font-size:15px;padding:32px 0}
+}
+@media(max-width:390px){
+ #home-page .wrap{width:90%}
+ #home-page .settings button{width:32px}
+ #home-page .calls .action{padding-inline:13px;font-size:15px}
+ #home-page .calls{gap:12px}
+ #home-page .calls .how{font-size:13px}
+ #home-page .systems{gap:14px;font-size:14px}
+}
+@media(max-width:352px){
+ #home-page .mast .word img{width:94px}
+ #home-page .calls .ico{display:none}
+ #home-page .try small{display:block;width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){#home-page *{transition:none!important}}

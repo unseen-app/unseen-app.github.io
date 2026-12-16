@@ -1,0 +1,20 @@
+#unseen-revision{font-family:Golos,Arial,sans-serif;font-size:16px;--unseen-orange:#f66327;--unseen-ink:#202225;--unseen-muted:#72777c;--unseen-paper:#fff;--unseen-line:#e2e4e6;--unseen-ease:cubic-bezier(.22,1,.36,1);color:#202225}
+#unseen-revision .site{position:relative;background:#fff;isolation:isolate;overflow:clip}
+#unseen-revision .header{padding-top:8px}
+#unseen-revision .header nav span{white-space:nowrap}
+#unseen-revision .enter,#unseen-revision .mascot-image,#unseen-revision .service-chip{animation:none}
+#unseen-revision .reveal{opacity:1;transform:none}
+#unseen-revision .privacy-section{padding-top:67px;padding-bottom:58px}
+#unseen-revision .signal-art .route-top{animation-play-state:paused}
+#unseen-revision .signal-art[data-connected=true] .route-top{animation-play-state:running}
+#unseen-revision .connection-switch>svg{width:30px;height:30px;color:#f66327;stroke-width:1.7}
+#unseen-revision .connection-switch[aria-pressed=false]>svg{color:#92999f}
+#unseen-revision .service-chip svg{width:22px;height:22px}
+#unseen-revision .demo-cursor>svg{width:23px;height:23px;color:#252b30;fill:#252b30;stroke:#fff;stroke-width:1}
+#unseen-revision .signal-landscape{opacity:var(--backdrop-opacity,1)}
+#unseen-revision .download-sheet{position:absolute;z-index:6;inset:82px 20px auto auto;max-width:320px;background:#fff;color:#252a2e;padding:22px;box-shadow:0 12px 50px #0002;border:1px solid #e2e4e6;border-radius:8px;font-size:15px;line-height:1.6}
+#unseen-revision .download-sheet strong{display:block;font-size:22px;font-weight:500;letter-spacing:-.04em;margin-bottom:12px}
+#unseen-revision .download-sheet button{display:block;width:100%;text-align:left;padding:13px 0;background:none;color:#252a2e;border-bottom:1px solid #e2e4e6;font-size:15px}
+#unseen-revision .download-sheet p{margin:12px 0 0;color:#7a8289;font-size:12px}
+#unseen-revision .editor-link-note{color:#7a8289;font-size:12px;line-height:1.6;margin-top:12px}
+@media(max-width:760px){#unseen-revision .header{padding-top:6px}#unseen-revision .privacy-section{padding-top:44px;padding-bottom:48px}#unseen-revision .privacy-section .workshop-copy h2{font-size:2.9rem}#unseen-revision .privacy-section .workshop-copy h2 br{display:initial}#unseen-revision .privacy-demo .sheet-foot{font-size:.5625rem}}

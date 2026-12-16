@@ -1,0 +1,76 @@
+<div class="sky" id="start">
+  <div class="city" aria-hidden="true">
+    <img class="sunset" src="@sunset" alt="" width="1774" height="887" fetchpriority="high">
+    <img class="night" src="@night" alt="" width="1774" height="887" decoding="async">
+    <svg class="cables" viewBox="0 0 1774 887" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <path id="signal-wire" pathLength="1000" d="M-5 841 C132 828 295 814 420 792 C569 766 707 711 844 591 L881 586 L916 590 C1003 597 1110 563 1200 521 C1347 452 1462 333 1544 213 L1565 197 Q1666 201 1780 144"/>
+        <radialGradient id="wire-halo"><stop stop-color="#fff5c3"/><stop offset=".25" stop-color="#ffac46" stop-opacity=".85"/><stop offset="1" stop-color="#ff7427" stop-opacity="0"/></radialGradient>
+      </defs>
+      <use href="#signal-wire" stroke="#ff7426" stroke-width="3.1" opacity=".92"/>
+      <use href="#signal-wire" class="hd-pulse aura" stroke="#ff832e" stroke-width="10"/>
+      <use href="#signal-wire" class="hd-pulse" stroke="#fff9cd" stroke-width="3.4"/>
+      <g class="beacon near"><circle cx="844" cy="591" r="20" fill="url(#wire-halo)"/><circle cx="844" cy="591" r="3" fill="#ffffdd"/></g>
+      <g class="beacon far"><circle cx="1544" cy="213" r="23" fill="url(#wire-halo)"/><circle cx="1544" cy="213" r="3.5" fill="#ffffdd"/></g>
+    </svg>
+  </div>
+  <header class="mast wrap">
+    <a class="word" href="#start" aria-label="Unseen, в начало"><img src="@logo" alt="Unseen" width="172" height="38"></a>
+    <nav><a href="#install">Установка</a><a href="#workshop" data-workshop>Мастерская</a><a href="#faq">Вопросы</a></nav>
+    <div class="settings">
+      <button class="light" type="button" aria-label="Ночной режим" aria-pressed="false" title="Ночной режим">@moon@sun</button>
+      <button class="motion" type="button" aria-label="Приостановить анимацию" aria-pressed="false" title="Приостановить анимацию">@pause@play</button>
+    </div>
+    <a class="mini" href="#downloads">Скачать</a>
+  </header>
+  <div class="intro-copy wrap">
+    <h1>Связь,<br>как раньше<span>.</span></h1>
+    <p>Unseen помогает обходить блокировки,<br class="wide-break"> чтобы смотреть видео и быть на связи<br class="wide-break"> с близкими.</p>
+    <div class="calls"><a class="action" href="#downloads">@download Скачать Unseen</a><a href="#install" class="how">Как установить</a></div>
+    <div class="price">Бесплатно, без регистрации и подписки</div>
+  </div>
+</div>
+<main>
+  <section class="files" id="downloads" aria-label="Скачать Unseen">
+    <div class="wrap file-list">@downloads</div>
+  </section>
+  <section class="guide" id="install">
+    <div class="wrap guide-in">
+      <div>
+        <h2>Как установить<span>.</span></h2>
+        <div class="systems" role="group" aria-label="Выбери устройство">
+          <button data-os="windows" aria-pressed="true">Windows</button>
+          <button data-os="android" aria-pressed="false">Android</button>
+          <button data-os="tv" aria-pressed="false">Android TV</button>
+        </div>
+      </div>
+      <div class="instructions" aria-live="polite">@steps</div>
+    </div>
+  </section>
+  <section class="privacy" id="privacy">
+    <div class="wrap split">
+      <div class="pitch">
+        <p class="tag">Мастерская Unseen</p>
+        <h2>Личное<br>прикрой<span>.</span></h2>
+        <p>Спрячь имя и телефон на скриншоте, закрой лицо пикселями или добавь водяной знак. Файл остаётся на твоём устройстве.</p>
+        <a class="action" href="#workshop" data-workshop>Открыть мастерскую</a>
+      </div>
+      <div class="example-chat" data-phase="idle">
+        <div class="paper">
+          <div class="chat-head"><b>М</b><div>Маша<small>в сети</small></div><time>18:42</time></div>
+          <p>Вот контакт фотографа. Скинешь в общий чат время встречи?</p>
+          <div class="contact"><span><strong>Алексей Иванов</strong><br>+7 (000) 123-45-67<i></i>@pointer</span></div>
+          <div class="reply">Да! Завтра в 19:00 у метро. @check</div>
+        </div>
+        <div class="try"><button type="button" class="hide-data">Скрыть контакты</button><small role="status">Пример переписки</small></div>
+      </div>
+    </div>
+  </section>
+  <section class="answers" id="faq">
+    <div class="wrap split">
+      <div class="pitch"><h2>Есть вопросы<span>?</span></h2><p>Если что-то не работает, напиши, какое у тебя устройство, версия Unseen и сеть.</p><a class="how" href="https://www.instagram.com/unseen.connect/" target="_blank" rel="noopener noreferrer">Написать разработчику</a></div>
+      @faq
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a class="word" href="#start"><img src="@logo" width="145" height="32" alt="Unseen"></a><a href="https://unseen-app.github.io/privacy.html">Конфиденциальность</a><a href="https://yoomoney.ru/to/410015465003404" target="_blank" rel="noopener noreferrer">Поддержать проект</a></div></footer>
