@@ -1,0 +1,16 @@
+# Render: настройки сервиса. Применяются, если создать Blueprint из репозитория.
+services:
+  - type: web
+    name: unseen-relay
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./relay-render/Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      # Не задан — узел впускает по заголовку устройства X-Unseen-Device.
+      # Задан — приложение должно присылать тот же токен.
+      - key: RELAY_TOKEN
+        sync: false
