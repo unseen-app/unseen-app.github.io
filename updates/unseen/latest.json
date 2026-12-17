@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "0.99.21",
-  "apk": "Unseen-0.99.21-122.apk",
-  "sha256": "5c97f530317f6b3d56d06e6defbc5323e63b19cb0a2004521d89a384ba922d4a",
-  "size": 6084147,
-  "notes": "Второй релей переехал на Render. Discord и X открываются. На мобильном интернете этот узел идёт первым."
+  "versionCode": 123,
+  "versionName": "0.99.22",
+  "apk": "Unseen-0.99.22-123.apk",
+  "sha256": "815c4a6f9f3b5cf3edfd535805b23ef46ff4d3c9504fd06ea8c99028cba5bbbd",
+  "size": 6100531,
+  "notes": "Unseen 0.99.22"
 }
