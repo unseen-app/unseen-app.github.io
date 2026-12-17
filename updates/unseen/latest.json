@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "0.99.22",
-  "apk": "Unseen-0.99.22-123.apk",
-  "sha256": "815c4a6f9f3b5cf3edfd535805b23ef46ff4d3c9504fd06ea8c99028cba5bbbd",
+  "versionCode": 124,
+  "versionName": "0.99.23",
+  "apk": "Unseen-0.99.23-124.apk",
+  "sha256": "f2beaf0594a722601d713268931c2e2fde8d95c83658c3ff267549a3035bba59",
   "size": 6100531,
-  "notes": "Unseen 0.99.22"
+  "notes": "Unseen 0.99.23"
 }
